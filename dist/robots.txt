@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://abdullah-al-jamil-portfolio.vercel.app/sitemap.xml
