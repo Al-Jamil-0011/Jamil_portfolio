@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/((?!images/|fonts/|assets/).*)", "destination": "/index.html" }],
+  "headers": [{ "source": "/(images|fonts|assets)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }]
+}
