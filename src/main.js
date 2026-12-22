@@ -96,7 +96,7 @@ let hero=calm?1:0,target=hero,proc=calm?1:0,procT=proc,touched=false;
 const pointer={x:0,y:0,sx:0,sy:0};addEventListener('pointermove',e=>{pointer.x=e.clientX/innerWidth*2-1;pointer.y=e.clientY/innerHeight*2-1},{passive:true});
 const slider=$('#simplify'),h1=$('#headline'),heroEl=$('#hero');
 const paintHero=()=>{h1.style.setProperty('--w',75+hero*41);heroEl.style.setProperty('--p',hero);heroEl.classList.toggle('simple',hero>.92);if(!touched||document.activeElement!==slider)slider.value=Math.round(hero*100)};
-slider.addEventListener('input',()=>{touched=true;target=slider.value/100});if(!calm)setTimeout(()=>{if(!touched)target=1},1300);
+slider.addEventListener('input',()=>{touched=true;target=slider.value/100});if(!calm){if(window.__splashActive)addEventListener('splash:done',()=>setTimeout(()=>{if(!touched)target=1},300),{once:true});else setTimeout(()=>{if(!touched)target=1},window.__splashActive===false?300:1300)}
 $('#toStores').onclick=()=>$('#stores').scrollIntoView({behavior:calm?'auto':'smooth'});
 let line=null;try{line=makeLine(src('me'),pointer)}catch{root.classList.add('nogl')}
 const hosts=$$('[data-form]'),seen=new Map();const io=new IntersectionObserver(es=>es.forEach(e=>seen.set(e.target,e.intersectionRatio)),{threshold:[0,.15,.5]});

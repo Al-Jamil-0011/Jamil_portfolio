@@ -5,9 +5,73 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Abdullah Al Jamil, Product Designer"><meta property="og:description" content="I design digital products that make complex things feel simple."><meta property="og:url" content="https://abdullah-al-jamil-portfolio.vercel.app/"><meta property="og:image" content="https://abdullah-al-jamil-portfolio.vercel.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://abdullah-al-jamil-portfolio.vercel.app/og.jpg">
 <link rel="canonical" href="https://abdullah-al-jamil-portfolio.vercel.app/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#e8eef2">
 <link rel="preload" href="/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/images/me.webp" as="image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Abdullah Al Jamil","jobTitle":"Sr. UX/UI Designer","worksFor":{"@type":"Organization","name":"Spark Tech Agency"},"url":"https://abdullah-al-jamil-portfolio.vercel.app","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"sameAs":["https://www.linkedin.com/in/al-jamil-b817442a2/","https://www.behance.net/abdullahaljamil1","https://github.com/Al-Jamil-0011"]}</script>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
 </head><body>
+<div id="splash" aria-hidden="true">
+<style>
+@property --r{syntax:'<length>';inherits:false;initial-value:0px}
+#splash{position:fixed;inset:0;height:100dvh;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:#e8eef2;color:#0d1d30;font-family:Mona,system-ui,sans-serif;-webkit-mask-image:radial-gradient(circle at var(--cx,50%) var(--cy,50%),transparent var(--r),#000 calc(var(--r) + 1px));mask-image:radial-gradient(circle at var(--cx,50%) var(--cy,50%),transparent var(--r),#000 calc(var(--r) + 1px))}
+[data-theme=dark] #splash{background:#0b1a2b;color:#eaf2f7}
+.sp-stage{position:relative;width:260px;height:260px;display:grid;place-items:center}
+@media(max-width:599px){.sp-stage{width:200px;height:200px}}
+.sp-glow{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,var(--lc,#ff4a26) 0%,transparent 70%);opacity:0;filter:blur(28px);transition:opacity .35s;will-change:opacity}
+.sp-svg{width:100%;height:100%;overflow:visible;will-change:transform}
+#sp-path{fill:none;stroke:var(--lc,#ff4a26);stroke-width:6.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.sp-img{position:absolute;width:62%;height:62%;border-radius:50%;object-fit:cover;opacity:0;transform:scale(.85);transition:opacity .35s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.2,.8,.2,1);will-change:opacity,transform}
+.sp-img.on{opacity:1;transform:scale(1)}.sp-txt{text-align:center;line-height:1.2}
+.sp-name{font-size:clamp(22px,3.2vw,30px);font-weight:800;letter-spacing:-.025em;font-variation-settings:"wdth" 75;opacity:0;transform:translateY(12px);transition:all .35s cubic-bezier(.2,.8,.2,1)}
+.sp-name.on{opacity:1;transform:none;font-variation-settings:"wdth" 116}
+.sp-role{margin-top:6px;font-size:clamp(14px,1.4vw,16px);font-weight:500;color:#4c5f73;opacity:0;transform:translateY(8px);transition:all .32s .05s cubic-bezier(.2,.8,.2,1)}
+[data-theme=dark] .sp-role{color:#a0b4c6}.sp-role.on{opacity:1;transform:none}
+#splash.fade .sp-img,#splash.fade .sp-name,#splash.fade .sp-role{opacity:0;transition:opacity .15s ease-out}
+</style>
+<div class="sp-stage"><div class="sp-glow"></div><svg class="sp-svg" viewBox="-150 -150 300 300"><path id="sp-path" pathLength="1"/></svg><img class="sp-img" src="/images/me.webp" alt=""></div>
+<div class="sp-txt"><div class="sp-name">Abdullah Al Jamil</div><div class="sp-role">Product Designer, Dhaka</div></div>
+<script>(function(){
+var T={drawStart:100,drawEnd:650,morphStart:650,morphEnd:1100,revealAt:950,exitAt:1300,exitDur:500,hardMax:2600};
+var sp=document.getElementById('splash'),doc=document.documentElement;
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches,force=new URLSearchParams(location.search).get('splash')==='1',seen=false;
+try{seen=!!sessionStorage.getItem('splash_seen')}catch(e){}
+if(calm||(seen&&!force)){sp.remove();return}
+try{sessionStorage.setItem('splash_seen','1')}catch(e){}
+window.__splashActive=true;doc.style.overflow='hidden';
+var path=document.getElementById('sp-path'),svg=sp.querySelector('.sp-svg'),glow=sp.querySelector('.sp-glow'),img=sp.querySelector('.sp-img'),nm=sp.querySelector('.sp-name'),rl=sp.querySelector('.sp-role');
+var N=120,R=105,S=52,TAU=Math.PI*2,tx=[],ty=[],cx=[],cy=[];
+for(var i=0;i<N;i++){var a=i/N*TAU;tx.push(S*(1.35*Math.sin(3*a+.4)+.75*Math.sin(7*a+1.1)+.34*Math.sin(13*a)));ty.push(S*(1.3*Math.cos(4*a+.9)+.7*Math.sin(9*a+.3)+.3*Math.cos(14*a)));cx.push(R*Math.cos(a));cy.push(R*Math.sin(a))}
+function build(m){var d='M';for(var i=0;i<N;i++){var u=i/N,k=m<=0?0:m>=1?1:Math.min(1,Math.max(0,(m*1.45-.45*u)));k=k*k*(3-2*k);var x=tx[i]+(cx[i]-tx[i])*k,y=ty[i]+(cy[i]-ty[i])*k;d+=(i?'L':'')+x.toFixed(1)+','+y.toFixed(1)}return d+'Z'}
+function bez(t){return t<=0?0:t>=1?1:1-Math.pow(1-t,3.2)}
+function lerpC(a,b,t){return'rgb('+Math.round(a[0]+(b[0]-a[0])*t)+','+Math.round(a[1]+(b[1]-a[1])*t)+','+Math.round(a[2]+(b[2]-a[2])*t)+')'}
+var C1=[255,74,38],C2=[245,163,0],C3=[0,143,128];
+path.setAttribute('d',build(0));
+var t0=performance.now(),revealed=false,exiting=false,exitT0=0,r0=0,r1=0,done=false,fontsOk=false;
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fontsOk=true});else fontsOk=true;
+function finish(){if(done)return;done=true;removeEventListener('pointerdown',skip);removeEventListener('keydown',skip);sp.remove();doc.style.overflow='';window.__splashActive=false;dispatchEvent(new Event('splash:done'))}
+function startExit(now){if(exiting||done)return;exiting=true;exitT0=now;sp.classList.add('fade');path.style.strokeDashoffset='0';path.setAttribute('d',build(1));sp.style.setProperty('--lc','#008f80');var rc=svg.getBoundingClientRect();sp.style.setProperty('--cx',(rc.left+rc.width/2)+'px');sp.style.setProperty('--cy',(rc.top+rc.height/2)+'px');r0=rc.width*(R/300)||91;r1=1.5*Math.max(innerWidth,innerHeight)}
+function skip(){startExit(performance.now())}
+addEventListener('pointerdown',skip,{passive:true});addEventListener('keydown',skip);
+function tick(now){
+  if(done)return;
+  var el=now-t0;
+  if(el>=T.hardMax){finish();return}
+  if(!exiting){
+    if(el>=T.drawStart){glow.style.opacity='.25';var dp=Math.min(1,(el-T.drawStart)/(T.drawEnd-T.drawStart));path.style.strokeDashoffset=(1-bez(dp)).toFixed(4)}
+    if(el>=T.morphStart){var mp=bez(Math.min(1,(el-T.morphStart)/(T.morphEnd-T.morphStart)));path.setAttribute('d',build(mp));sp.style.setProperty('--lc',mp<.5?lerpC(C1,C2,mp*2):lerpC(C2,C3,(mp-.5)*2))}
+    if(!revealed&&el>=T.revealAt){revealed=true;if(img.complete&&img.naturalWidth)img.classList.add('on');nm.classList.add('on');rl.classList.add('on')}
+    if((el>=T.exitAt&&fontsOk)||el>=T.hardMax-T.exitDur)startExit(now);
+  }
+  if(exiting){
+    var ep=bez(Math.min(1,(now-exitT0)/T.exitDur)),r=r0+(r1-r0)*ep;
+    sp.style.setProperty('--r',Math.max(0,r-3)+'px');
+    svg.style.transform='scale('+(r/r0)+')';
+    if(ep>=1){finish();return}
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+})();</script>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="mtop"><a class="me" href="https://abdullah-al-jamil-portfolio.vercel.app/about">Abdullah Al Jamil</a><button class="theme" type="button"><i></i></button></div>
 <header><div class="bar"><a class="me" href="https://abdullah-al-jamil-portfolio.vercel.app/about">Abdullah Al Jamil</a><nav class="tabs" aria-label="Main"><span class="pill"></span><a href="/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span></a><a href="/case-studies" data-tab="case-studies" aria-label="Case studies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg><span class="lg">Case studies</span><span class="sm" aria-hidden="true">Cases</span></a><a href="/projects" data-tab="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Projects</span></a><a href="/services" data-tab="services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18"/></svg><span>Services</span></a><a href="/about" data-tab="about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM4 21c0-5 3-7 8-7s8 2 8 7"/></svg><span>About</span></a><a href="/contact" data-tab="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg><span>Contact</span></a></nav><button class="theme" type="button"><i></i></button></div></header>
